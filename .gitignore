@@ -1,0 +1,21 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+credentials.json
+token.json
+
+# AI models
+*.gguf
+*.safetensors
+.ollama/
+models/
+
+# Temporary files
+*.log
+.vscode/
